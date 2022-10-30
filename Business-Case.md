@@ -75,6 +75,8 @@ Mercado nichado
 
 * Lucro restrito a propaganda feita no site 
 
+* Ticket médio alto (1.500,00 R$) 
+
 ### Referências 
 [Valor Presente Líquido (1).xlsx](https://github.com/dsm-cefet-rj/trabalho-integrado-2022-2-grupo_2_psw/files/9896954/Valor.Presente.Liquido.1.xlsx)
 

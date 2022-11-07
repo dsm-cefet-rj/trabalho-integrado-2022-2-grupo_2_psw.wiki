@@ -5,7 +5,7 @@
 <body>
 <!--StartFragment-->
 
-Categoria de risco | Descrição do risco | Probabilidade | Tempo | Nével de Impacto | Estratégia para gerenciar | Plano de Ação
+Categoria de risco | Descrição do risco | Probabilidade | Tempo | Nível de Impacto | Estratégia para gerenciar | Plano de Ação
 -- | -- | -- | -- | -- | -- | --
 Técnico | Dificuldade para escalonar | 50% | 6 semanas | 1 | Prevenir | Utilizar tecnologias de ponta do mercado
 Gerencia | Alteração no escopo do projeto | 30% | 4 semanas | 2 | Sem ação |  

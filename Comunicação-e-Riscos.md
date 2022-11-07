@@ -28,6 +28,7 @@ Tipo de   Comunicação | Objetivo | Meio | Frequência | Público-alvo | Dono |
 Relatório de teste   de qualidade | Garantir a   qualidade do software | Whatsapp | Semanalmente | Stakeholders | Equipe de   gestão | Relatório de   qualidade
 Relatório de exibição   de progresso | Incluir uma   área abrangendo o atual progresso do projeto. | Github | Indefinida   mas constante | Stakeholders | Equipe de   gestão e desenvolvedores | Commits via   github e inclusão de páginas na wiki.
 Reunião de   desenvolvimento | Manter todas as   atividades dos desenvolvedores alinhadas entre eles mesmos. | Discord | Semanalmente | Desenvolvedores | Desenvolvedores | Ato da   reunião
+Reunião de gestão | Delegar as atividades de gestão da semana | Discord | Gestão | Gestão | Ato da reunião | --
 
 </body>
 </html>

@@ -21,12 +21,7 @@ Gerencia | Erro na estimativa de prazos | 30% | 2 semanas | 7 | Mitigar | Reuni�
 
 ## Comunicação
 <html>
-
-
 <body>
-
-
-
 
 Tipo de   Comunicação | Objetivo | Meio | Frequência | Público-alvo | Dono | Entregas
 -- | -- | -- | -- | -- | -- | --
@@ -34,9 +29,5 @@ Relatório de teste   de qualidade | Garantir a   qualidade do software | Whatsa
 Relatório de exibição   de progresso | Incluir uma   área abrangendo o atual progresso do projeto. | Github | Indefinida   mas constante | Stakeholders | Equipe de   gestão e desenvolvedores | Commits via   github e inclusão de páginas na wiki.
 Reunião de   desenvolvimento | Manter todas as   atividades dos desenvolvedores alinhadas entre eles mesmos. | Discord | Semanalmente | Desenvolvedores | Desenvolvedores | Ato da   reunião
 
-
-
-<!--EndFragment-->
 </body>
-
 </html>

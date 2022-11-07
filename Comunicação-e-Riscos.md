@@ -29,6 +29,7 @@ Relatório de teste   de qualidade | Garantir a   qualidade do software | Whatsa
 Relatório de exibição   de progresso | Incluir uma   área abrangendo o atual progresso do projeto. | Github | Indefinida   mas constante | Stakeholders | Equipe de   gestão e desenvolvedores | Commits via   github e inclusão de páginas na wiki.
 Reunião de   desenvolvimento | Manter todas as   atividades dos desenvolvedores alinhadas entre eles mesmos. | Discord | Semanalmente | Desenvolvedores | Desenvolvedores | Ato da   reunião
 Reunião de gestão | Delegar as atividades de gestão da semana | Discord | Semanalmente | Gestão | Gestão | Ato da reunião 
+Reunião GPTI e PSW | Esclarecer dúvidas que eventualmente surgem acerca do desenvolvimento | Microsoft Teams | Quando faz-se necessário | Stakeholders | GPTI | Ato da reunião
 
 </body>
 </html>

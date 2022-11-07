@@ -77,7 +77,7 @@ De acordo com o planejamento de fluxo de caixa do índice benefício-custo é de
 * Ticket médio alto (1.500,00 R$) 
 
 ### Referências 
-[Valor Presente Líquido.xlsx](https://github.com/dsm-cefet-rj/trabalho-integrado-2022-2-grupo_2_psw/files/9947646/Valor.Presente.Liquido.xlsx)
+[Valor Presente Líquido.xlsx](https://github.com/dsm-cefet-rj/trabalho-integrado-2022-2-grupo_2_psw/files/9947651/Valor.Presente.Liquido.xlsx)
 
 [Valor de uma agência de Marketing](https://www.cronoshare.com.br/quanto-custa/agencia-marketing-digital )
 

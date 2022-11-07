@@ -25,10 +25,10 @@ Gerencia | Erro na estimativa de prazos | 30% | 2 semanas | 7 | Mitigar | Reuni�
 
 Tipo de   Comunicação | Objetivo | Meio | Frequência | Público-alvo | Dono | Entregas
 -- | -- | -- | -- | -- | -- | --
-Relatório de teste   de qualidade | Garantir a   qualidade do software | Whatsapp | Semanalmente | Stakeholders | Equipe de   gestão | Relatório de   qualidade
+Relatório de teste   de qualidade | Garantir a   qualidade do software | Whatsapp | Semanalmente | Stakeholders | GPTI | Relatório de   qualidade
 Relatório de exibição   de progresso | Incluir uma   área abrangendo o atual progresso do projeto. | Github | Indefinida   mas constante | Stakeholders | Equipe de   gestão e desenvolvedores | Commits via   github e inclusão de páginas na wiki.
-Reunião de   desenvolvimento | Manter todas as   atividades dos desenvolvedores alinhadas entre eles mesmos. | Discord | Semanalmente | Desenvolvedores | Desenvolvedores | Ato da   reunião
-Reunião de gestão | Delegar as atividades de gestão da semana | Discord | Semanalmente | Gestão | Gestão | Ato da reunião 
+Reunião PSW | Manter todas as   atividades dos desenvolvedores alinhadas entre eles mesmos. | Discord | Semanalmente | PSW | PSW | Ato da   reunião
+Reunião GPTI | Delegar as atividades de gestão da semana | Discord | Semanalmente | Gestão | Gestão | Ato da reunião 
 Reunião GPTI e PSW | Esclarecer dúvidas que eventualmente surgem acerca do desenvolvimento | Microsoft Teams | Quando faz-se necessário | Stakeholders | GPTI | Ato da reunião
 
 </body>

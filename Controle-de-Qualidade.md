@@ -8,7 +8,7 @@ A fim de implantar um controle de qualidade estruturado, cada gestor fará o con
 | ------------- | ------------- |
 | Vinicius Kayo  | Carrinho  |
 | Vinicius Pessanha  | Pagamento  |
-| Raúl Gomes  | Chat  |
+| Raul Gomes  | Chat  |
 | Lucas Rocha  | Item  |
 # Ferramentas
 <ul>

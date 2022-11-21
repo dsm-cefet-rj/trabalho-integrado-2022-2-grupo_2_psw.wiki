@@ -89,9 +89,8 @@ Riscos desconhecidos é igual a 10% do valor total do projeto (desconsiderando o
 
 Custo do projeto | R$ 13.824,00
 -- | --
-Riscos | R$ 5.760,00
-Riscos desconhecidos | R$ 1.920,00
-Total | R$ 21.504,00
+Riscos | R$ 8.371,00
+Total | R$ 22.195,00
 
 <!--EndFragment-->
 </body>

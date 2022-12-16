@@ -72,8 +72,6 @@ De acordo com o planejamento de fluxo de caixa do índice benefício-custo é de
 
 * Garantir a segurança dos envolvidos na transação é uma tarefa muito complicada 
 
-* Lucro restrito a propaganda feita no site 
-
 * Ticket médio alto (1.500,00 R$) 
 
 ### Referências 

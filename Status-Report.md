@@ -43,7 +43,7 @@ Data | Meio de comunicação | Motivo | Integrantes
 </html>
 
 ## Report Riscos
-![image](https://user-images.githubusercontent.com/97916637/208218495-ae84ec4a-a6f3-48ad-b770-4016de855af4.png)
+![image](https://user-images.githubusercontent.com/97916637/208250400-9e27aa4e-ce71-450c-af9c-dee4036cc55c.png)
 
 ## Matriz de Partes interessadas
 ![image](https://user-images.githubusercontent.com/97916637/208218840-99577560-5310-404c-bcbf-449f19b0b297.png)

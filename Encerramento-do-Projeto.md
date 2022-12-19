@@ -20,3 +20,6 @@ Produtividade da Equipe | A equipe demonstra engajmento no projeto e esfoço con
 <!--EndFragment-->
 </body>
 </html>
+
+## Relatório de conclusão de projeto
+[Projeto Completo Report - Colectting.docx](https://github.com/dsm-cefet-rj/trabalho-integrado-2022-2-grupo_2_psw/files/10262408/Projeto.Completo.Report.-.Colectting.docx)

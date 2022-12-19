@@ -20,6 +20,10 @@
 ![image](https://user-images.githubusercontent.com/97916637/208218883-1f739830-a2b9-45a1-85ba-99c3a13f1a72.png)
 ![image](https://user-images.githubusercontent.com/97916637/208218893-de165b8d-316f-4e90-8153-6111cd75bbb6.png)
 
+## Status Report 19/12/22
+![image](https://user-images.githubusercontent.com/97916637/208335341-aecf691f-df4a-46b4-aa8a-7fd8353b6b24.png)
+![image](https://user-images.githubusercontent.com/97916637/208335374-48ffd931-b7ec-486c-9aca-11ba8c5aa064.png)
+
 ## Report Qualidade 16/12/22
 * Imagem não está sendo upada ainda
 * MongoDB só funciona na maquina do Gabriel
@@ -49,4 +53,5 @@ Data | Meio de comunicação | Motivo | Integrantes
 ![image](https://user-images.githubusercontent.com/97916637/208218840-99577560-5310-404c-bcbf-449f19b0b297.png)
 
 ## Referencias
-[Status Report](https://github.com/dsm-cefet-rj/trabalho-integrado-2022-2-grupo_2_psw/files/10250566/Status.Report.xlsx)
+[Status Report.xlsx](https://github.com/dsm-cefet-rj/trabalho-integrado-2022-2-grupo_2_psw/files/10255416/Status.Report.xlsx)
+
